@@ -1,0 +1,2 @@
+[console_scripts]
+ky-phonemize = custom_ky_phonemizer.cli:main

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "custom-ky-phonemizer"
+version = "0.1.0"
+description = "Kyrgyz text preprocessing + stress + IPA broad phonemization"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+russian = ["pymorphy2>=0.9.1", "pymorphy2-dicts-ru>=2.4.417127.4579844"]
+
+[project.scripts]
+ky-phonemize = "custom_ky_phonemizer.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
